@@ -1,0 +1,28 @@
+{
+  "topic": "fraud-signals",
+  "prod_version": "v1.0",
+  "shadow_version": "v2.0-shadow",
+  "total_comparisons": 281,
+  "agreement_rate": 0.9253,
+  "prod_p50_ms": 46.44,
+  "prod_p99_ms": 55.52,
+  "shadow_p50_ms": 49.84,
+  "shadow_p99_ms": 57.98,
+  "latency_delta_pct": 4.43,
+  "kl_divergence": 0.012999,
+  "prod_error_rate": 0.0,
+  "shadow_error_rate": 0.0,
+  "promote_recommended": true,
+  "promotion_blockers": [],
+  "evidence": {
+    "agreement_rate": 0.9253,
+    "agreement_threshold": 0.85,
+    "prod_p99_ms": 55.52,
+    "shadow_p99_ms": 57.98,
+    "latency_delta_pct": 4.43,
+    "kl_divergence": 0.012999,
+    "score_delta_mean": 0.0747,
+    "n_comparisons": 281,
+    "min_required": 100
+  }
+}

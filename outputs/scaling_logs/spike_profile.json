@@ -1,0 +1,902 @@
+[
+  {
+    "second": 0,
+    "rps": 1000,
+    "traffic_mult": 1.0,
+    "p50_latency_ms": 38.1,
+    "p95_latency_ms": 51.5,
+    "p99_latency_ms": 44.8,
+    "is_spike": false,
+    "autoscale_triggered": false
+  },
+  {
+    "second": 1,
+    "rps": 1133,
+    "traffic_mult": 1.13,
+    "p50_latency_ms": 36.2,
+    "p95_latency_ms": 49.0,
+    "p99_latency_ms": 42.6,
+    "is_spike": false,
+    "autoscale_triggered": false
+  },
+  {
+    "second": 2,
+    "rps": 1266,
+    "traffic_mult": 1.27,
+    "p50_latency_ms": 34.8,
+    "p95_latency_ms": 47.1,
+    "p99_latency_ms": 40.9,
+    "is_spike": false,
+    "autoscale_triggered": false
+  },
+  {
+    "second": 3,
+    "rps": 1400,
+    "traffic_mult": 1.4,
+    "p50_latency_ms": 37.4,
+    "p95_latency_ms": 50.6,
+    "p99_latency_ms": 44.0,
+    "is_spike": false,
+    "autoscale_triggered": false
+  },
+  {
+    "second": 4,
+    "rps": 1533,
+    "traffic_mult": 1.53,
+    "p50_latency_ms": 38.6,
+    "p95_latency_ms": 52.2,
+    "p99_latency_ms": 45.4,
+    "is_spike": true,
+    "autoscale_triggered": false
+  },
+  {
+    "second": 5,
+    "rps": 1666,
+    "traffic_mult": 1.67,
+    "p50_latency_ms": 38.5,
+    "p95_latency_ms": 52.1,
+    "p99_latency_ms": 45.3,
+    "is_spike": true,
+    "autoscale_triggered": false
+  },
+  {
+    "second": 6,
+    "rps": 1800,
+    "traffic_mult": 1.8,
+    "p50_latency_ms": 36.0,
+    "p95_latency_ms": 48.8,
+    "p99_latency_ms": 42.4,
+    "is_spike": true,
+    "autoscale_triggered": false
+  },
+  {
+    "second": 7,
+    "rps": 1933,
+    "traffic_mult": 1.93,
+    "p50_latency_ms": 36.1,
+    "p95_latency_ms": 48.9,
+    "p99_latency_ms": 42.5,
+    "is_spike": true,
+    "autoscale_triggered": false
+  },
+  {
+    "second": 8,
+    "rps": 2066,
+    "traffic_mult": 2.07,
+    "p50_latency_ms": 40.6,
+    "p95_latency_ms": 55.0,
+    "p99_latency_ms": 47.8,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 9,
+    "rps": 2200,
+    "traffic_mult": 2.2,
+    "p50_latency_ms": 38.3,
+    "p95_latency_ms": 51.8,
+    "p99_latency_ms": 45.0,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 10,
+    "rps": 2333,
+    "traffic_mult": 2.33,
+    "p50_latency_ms": 43.0,
+    "p95_latency_ms": 58.1,
+    "p99_latency_ms": 50.5,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 11,
+    "rps": 2466,
+    "traffic_mult": 2.47,
+    "p50_latency_ms": 40.9,
+    "p95_latency_ms": 55.4,
+    "p99_latency_ms": 48.2,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 12,
+    "rps": 2600,
+    "traffic_mult": 2.6,
+    "p50_latency_ms": 44.2,
+    "p95_latency_ms": 59.8,
+    "p99_latency_ms": 52.0,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 13,
+    "rps": 2733,
+    "traffic_mult": 2.73,
+    "p50_latency_ms": 41.5,
+    "p95_latency_ms": 56.2,
+    "p99_latency_ms": 48.9,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 14,
+    "rps": 2866,
+    "traffic_mult": 2.87,
+    "p50_latency_ms": 49.7,
+    "p95_latency_ms": 67.3,
+    "p99_latency_ms": 58.5,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 15,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 50.1,
+    "p95_latency_ms": 67.8,
+    "p99_latency_ms": 58.9,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 16,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 49.4,
+    "p95_latency_ms": 66.8,
+    "p99_latency_ms": 58.1,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 17,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 53.8,
+    "p95_latency_ms": 72.8,
+    "p99_latency_ms": 63.3,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 18,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 48.7,
+    "p95_latency_ms": 65.9,
+    "p99_latency_ms": 57.3,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 19,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 52.9,
+    "p95_latency_ms": 71.6,
+    "p99_latency_ms": 62.3,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 20,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 51.5,
+    "p95_latency_ms": 69.7,
+    "p99_latency_ms": 60.6,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 21,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 54.6,
+    "p95_latency_ms": 73.9,
+    "p99_latency_ms": 64.2,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 22,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 54.9,
+    "p95_latency_ms": 74.3,
+    "p99_latency_ms": 64.6,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 23,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 49.2,
+    "p95_latency_ms": 66.5,
+    "p99_latency_ms": 57.8,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 24,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 52.7,
+    "p95_latency_ms": 71.3,
+    "p99_latency_ms": 62.0,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 25,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 56.9,
+    "p95_latency_ms": 77.0,
+    "p99_latency_ms": 66.9,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 26,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 52.2,
+    "p95_latency_ms": 70.7,
+    "p99_latency_ms": 61.4,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 27,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 50.0,
+    "p95_latency_ms": 67.6,
+    "p99_latency_ms": 58.8,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 28,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 46.8,
+    "p95_latency_ms": 63.3,
+    "p99_latency_ms": 55.0,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 29,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 45.7,
+    "p95_latency_ms": 61.9,
+    "p99_latency_ms": 53.8,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 30,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 46.9,
+    "p95_latency_ms": 63.5,
+    "p99_latency_ms": 55.2,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 31,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 57.0,
+    "p95_latency_ms": 77.1,
+    "p99_latency_ms": 67.1,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 32,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 50.9,
+    "p95_latency_ms": 68.8,
+    "p99_latency_ms": 59.9,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 33,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 51.4,
+    "p95_latency_ms": 69.6,
+    "p99_latency_ms": 60.5,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 34,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 49.3,
+    "p95_latency_ms": 66.7,
+    "p99_latency_ms": 58.0,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 35,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 52.2,
+    "p95_latency_ms": 70.6,
+    "p99_latency_ms": 61.4,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 36,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 50.6,
+    "p95_latency_ms": 68.5,
+    "p99_latency_ms": 59.5,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 37,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 47.9,
+    "p95_latency_ms": 64.9,
+    "p99_latency_ms": 56.4,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 38,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 46.2,
+    "p95_latency_ms": 62.5,
+    "p99_latency_ms": 54.4,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 39,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 45.4,
+    "p95_latency_ms": 61.4,
+    "p99_latency_ms": 53.4,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 40,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 49.5,
+    "p95_latency_ms": 67.0,
+    "p99_latency_ms": 58.3,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 41,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 49.8,
+    "p95_latency_ms": 67.3,
+    "p99_latency_ms": 58.5,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 42,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 52.4,
+    "p95_latency_ms": 70.8,
+    "p99_latency_ms": 61.6,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 43,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 54.5,
+    "p95_latency_ms": 73.8,
+    "p99_latency_ms": 64.2,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 44,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 48.4,
+    "p95_latency_ms": 65.5,
+    "p99_latency_ms": 56.9,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 45,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 49.5,
+    "p95_latency_ms": 66.9,
+    "p99_latency_ms": 58.2,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 46,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 55.6,
+    "p95_latency_ms": 75.2,
+    "p99_latency_ms": 65.4,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 47,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 54.5,
+    "p95_latency_ms": 73.7,
+    "p99_latency_ms": 64.1,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 48,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 46.1,
+    "p95_latency_ms": 62.4,
+    "p99_latency_ms": 54.3,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 49,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 55.1,
+    "p95_latency_ms": 74.5,
+    "p99_latency_ms": 64.8,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 50,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 48.8,
+    "p95_latency_ms": 66.0,
+    "p99_latency_ms": 57.4,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 51,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 49.9,
+    "p95_latency_ms": 67.5,
+    "p99_latency_ms": 58.7,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 52,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 52.4,
+    "p95_latency_ms": 70.9,
+    "p99_latency_ms": 61.7,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 53,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 49.4,
+    "p95_latency_ms": 66.8,
+    "p99_latency_ms": 58.1,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 54,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 49.0,
+    "p95_latency_ms": 66.3,
+    "p99_latency_ms": 57.7,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 55,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 49.2,
+    "p95_latency_ms": 66.6,
+    "p99_latency_ms": 57.9,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 56,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 53.8,
+    "p95_latency_ms": 72.8,
+    "p99_latency_ms": 63.3,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 57,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 49.0,
+    "p95_latency_ms": 66.3,
+    "p99_latency_ms": 57.6,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 58,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 49.9,
+    "p95_latency_ms": 67.6,
+    "p99_latency_ms": 58.8,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 59,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 50.8,
+    "p95_latency_ms": 68.8,
+    "p99_latency_ms": 59.8,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 60,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 46.4,
+    "p95_latency_ms": 62.8,
+    "p99_latency_ms": 54.6,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 61,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 51.3,
+    "p95_latency_ms": 69.4,
+    "p99_latency_ms": 60.3,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 62,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 53.6,
+    "p95_latency_ms": 72.5,
+    "p99_latency_ms": 63.0,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 63,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 50.7,
+    "p95_latency_ms": 68.6,
+    "p99_latency_ms": 59.7,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 64,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 49.5,
+    "p95_latency_ms": 67.0,
+    "p99_latency_ms": 58.3,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 65,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 48.2,
+    "p95_latency_ms": 65.3,
+    "p99_latency_ms": 56.8,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 66,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 49.6,
+    "p95_latency_ms": 67.1,
+    "p99_latency_ms": 58.4,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 67,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 50.2,
+    "p95_latency_ms": 67.9,
+    "p99_latency_ms": 59.1,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 68,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 47.4,
+    "p95_latency_ms": 64.1,
+    "p99_latency_ms": 55.7,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 69,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 48.1,
+    "p95_latency_ms": 65.0,
+    "p99_latency_ms": 56.6,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 70,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 48.8,
+    "p95_latency_ms": 66.1,
+    "p99_latency_ms": 57.4,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 71,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 47.4,
+    "p95_latency_ms": 64.1,
+    "p99_latency_ms": 55.8,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 72,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 51.1,
+    "p95_latency_ms": 69.1,
+    "p99_latency_ms": 60.1,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 73,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 52.3,
+    "p95_latency_ms": 70.7,
+    "p99_latency_ms": 61.5,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 74,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 49.4,
+    "p95_latency_ms": 66.8,
+    "p99_latency_ms": 58.1,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 75,
+    "rps": 3000,
+    "traffic_mult": 3.0,
+    "p50_latency_ms": 49.8,
+    "p95_latency_ms": 67.3,
+    "p99_latency_ms": 58.5,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 76,
+    "rps": 2866,
+    "traffic_mult": 2.87,
+    "p50_latency_ms": 51.1,
+    "p95_latency_ms": 69.2,
+    "p99_latency_ms": 60.1,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 77,
+    "rps": 2733,
+    "traffic_mult": 2.73,
+    "p50_latency_ms": 47.1,
+    "p95_latency_ms": 63.7,
+    "p99_latency_ms": 55.4,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 78,
+    "rps": 2600,
+    "traffic_mult": 2.6,
+    "p50_latency_ms": 47.8,
+    "p95_latency_ms": 64.7,
+    "p99_latency_ms": 56.2,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 79,
+    "rps": 2466,
+    "traffic_mult": 2.47,
+    "p50_latency_ms": 40.1,
+    "p95_latency_ms": 54.2,
+    "p99_latency_ms": 47.2,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 80,
+    "rps": 2333,
+    "traffic_mult": 2.33,
+    "p50_latency_ms": 42.5,
+    "p95_latency_ms": 57.5,
+    "p99_latency_ms": 50.0,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 81,
+    "rps": 2200,
+    "traffic_mult": 2.2,
+    "p50_latency_ms": 43.0,
+    "p95_latency_ms": 58.2,
+    "p99_latency_ms": 50.6,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 82,
+    "rps": 2066,
+    "traffic_mult": 2.07,
+    "p50_latency_ms": 45.7,
+    "p95_latency_ms": 61.8,
+    "p99_latency_ms": 53.7,
+    "is_spike": true,
+    "autoscale_triggered": true
+  },
+  {
+    "second": 83,
+    "rps": 1933,
+    "traffic_mult": 1.93,
+    "p50_latency_ms": 41.7,
+    "p95_latency_ms": 56.4,
+    "p99_latency_ms": 49.1,
+    "is_spike": true,
+    "autoscale_triggered": false
+  },
+  {
+    "second": 84,
+    "rps": 1800,
+    "traffic_mult": 1.8,
+    "p50_latency_ms": 36.7,
+    "p95_latency_ms": 49.7,
+    "p99_latency_ms": 43.2,
+    "is_spike": true,
+    "autoscale_triggered": false
+  },
+  {
+    "second": 85,
+    "rps": 1666,
+    "traffic_mult": 1.67,
+    "p50_latency_ms": 34.1,
+    "p95_latency_ms": 46.1,
+    "p99_latency_ms": 40.1,
+    "is_spike": true,
+    "autoscale_triggered": false
+  },
+  {
+    "second": 86,
+    "rps": 1533,
+    "traffic_mult": 1.53,
+    "p50_latency_ms": 37.4,
+    "p95_latency_ms": 50.7,
+    "p99_latency_ms": 44.1,
+    "is_spike": true,
+    "autoscale_triggered": false
+  },
+  {
+    "second": 87,
+    "rps": 1400,
+    "traffic_mult": 1.4,
+    "p50_latency_ms": 41.0,
+    "p95_latency_ms": 55.5,
+    "p99_latency_ms": 48.3,
+    "is_spike": false,
+    "autoscale_triggered": false
+  },
+  {
+    "second": 88,
+    "rps": 1266,
+    "traffic_mult": 1.27,
+    "p50_latency_ms": 35.8,
+    "p95_latency_ms": 48.4,
+    "p99_latency_ms": 42.1,
+    "is_spike": false,
+    "autoscale_triggered": false
+  },
+  {
+    "second": 89,
+    "rps": 1133,
+    "traffic_mult": 1.13,
+    "p50_latency_ms": 37.7,
+    "p95_latency_ms": 51.0,
+    "p99_latency_ms": 44.4,
+    "is_spike": false,
+    "autoscale_triggered": false
+  }
+]

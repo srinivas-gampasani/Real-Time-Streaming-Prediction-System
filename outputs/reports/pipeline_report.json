@@ -1,0 +1,139 @@
+{
+  "pipeline_run": "2026-06-22T20:37:18Z",
+  "model_training": {
+    "user-events": {
+      "roc_auc": 0.6931,
+      "train_samples": 4000
+    },
+    "fraud-signals": {
+      "roc_auc": 1.0,
+      "train_samples": 6400
+    },
+    "demand-forecast": {
+      "mae": 1.863,
+      "mape_pct": 9.57,
+      "train_samples": 4800
+    }
+  },
+  "inference_summary": {
+    "total_inferences": 8133,
+    "latency_stats": {
+      "latency": {
+        "mean": 43.143,
+        "p50": 43.39,
+        "p95": 52.56,
+        "p99": 55.718,
+        "count": 8133
+      },
+      "p99_spike": {
+        "mean": 55.013,
+        "p50": 56.37,
+        "p95": 57.405,
+        "p99": 57.497,
+        "count": 3
+      },
+      "total_requests": 8133,
+      "total_errors": 0,
+      "uptime_s": 38.79,
+      "p99_latency_ms": 55.72,
+      "p95_latency_ms": 52.56,
+      "p50_latency_ms": 43.39
+    }
+  },
+  "spike_summary": {
+    "peak_rps": 3000,
+    "peak_p99_ms": 67.1,
+    "max_instances": 2,
+    "scale_events": 0
+  },
+  "shadow_reports": [
+    {
+      "topic": "user-events",
+      "prod_version": "v1.0",
+      "shadow_version": "v2.0-shadow",
+      "total_comparisons": 316,
+      "agreement_rate": 0.5032,
+      "prod_p50_ms": 39.81,
+      "prod_p99_ms": 50.08,
+      "shadow_p50_ms": 39.88,
+      "shadow_p99_ms": 49.3,
+      "latency_delta_pct": -1.55,
+      "kl_divergence": 0.095083,
+      "prod_error_rate": 0.0,
+      "shadow_error_rate": 0.0,
+      "promote_recommended": false,
+      "promotion_blockers": [
+        "Agreement rate too low: 0.503 < 0.85"
+      ],
+      "evidence": {
+        "agreement_rate": 0.5032,
+        "agreement_threshold": 0.85,
+        "prod_p99_ms": 50.08,
+        "shadow_p99_ms": 49.3,
+        "latency_delta_pct": -1.55,
+        "kl_divergence": 0.095083,
+        "score_delta_mean": 0.2462,
+        "n_comparisons": 316,
+        "min_required": 100
+      }
+    },
+    {
+      "topic": "fraud-signals",
+      "prod_version": "v1.0",
+      "shadow_version": "v2.0-shadow",
+      "total_comparisons": 281,
+      "agreement_rate": 0.9253,
+      "prod_p50_ms": 46.44,
+      "prod_p99_ms": 55.52,
+      "shadow_p50_ms": 49.84,
+      "shadow_p99_ms": 57.98,
+      "latency_delta_pct": 4.43,
+      "kl_divergence": 0.012999,
+      "prod_error_rate": 0.0,
+      "shadow_error_rate": 0.0,
+      "promote_recommended": true,
+      "promotion_blockers": [],
+      "evidence": {
+        "agreement_rate": 0.9253,
+        "agreement_threshold": 0.85,
+        "prod_p99_ms": 55.52,
+        "shadow_p99_ms": 57.98,
+        "latency_delta_pct": 4.43,
+        "kl_divergence": 0.012999,
+        "score_delta_mean": 0.0747,
+        "n_comparisons": 281,
+        "min_required": 100
+      }
+    },
+    {
+      "topic": "demand-forecast",
+      "prod_version": "v1.0",
+      "shadow_version": "v2.0-shadow",
+      "total_comparisons": 270,
+      "agreement_rate": 0.0519,
+      "prod_p50_ms": 42.0,
+      "prod_p99_ms": 56.67,
+      "shadow_p50_ms": 42.53,
+      "shadow_p99_ms": 55.4,
+      "latency_delta_pct": -2.24,
+      "kl_divergence": NaN,
+      "prod_error_rate": 0.0,
+      "shadow_error_rate": 0.0,
+      "promote_recommended": false,
+      "promotion_blockers": [
+        "Agreement rate too low: 0.052 < 0.85"
+      ],
+      "evidence": {
+        "agreement_rate": 0.0519,
+        "agreement_threshold": 0.85,
+        "prod_p99_ms": 56.67,
+        "shadow_p99_ms": 55.4,
+        "latency_delta_pct": -2.24,
+        "kl_divergence": NaN,
+        "score_delta_mean": 22.0007,
+        "n_comparisons": 270,
+        "min_required": 100
+      }
+    }
+  ]
+}
